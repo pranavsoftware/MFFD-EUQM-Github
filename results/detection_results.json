@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "timestamp": "2026-01-15T04:43:35.807575",
+    "model_name": "AudioDeepfakeDetector",
+    "architecture": "Multi-Domain Fusion (CNN + LSTM + 1D-CNN + Attention)",
+    "version": "1.0.0",
+    "environment": "Local (VS Code)"
+  },
+  "configuration": {
+    "sample_rate": 16000,
+    "audio_duration": 4.0,
+    "n_mels": 128,
+    "n_mfcc": 40,
+    "batch_size": 32,
+    "epochs": 50,
+    "learning_rate": 0.0001,
+    "cnn_filters": [
+      32,
+      64,
+      128,
+      256
+    ],
+    "lstm_units": 128,
+    "attention_heads": 4
+  },
+  "training": {
+    "epochs_trained": 46,
+    "final_train_loss": 0.07672661927247805,
+    "final_train_accuracy": 0.9781203381402287,
+    "best_val_loss": 0.02205113714028682,
+    "best_val_accuracy": 0.9976798143851509,
+    "best_val_auc": 1.0
+  },
+  "evaluation": {
+    "test_accuracy": 0.9953703703703703,
+    "test_precision": 0.9782608695652174,
+    "test_recall": 1.0,
+    "test_f1_score": 0.989010989010989,
+    "test_auc_roc": 0.9999675113710201,
+    "test_eer": 0.0014619883040935672,
+    "false_positive_rate": 0.005847953216374269,
+    "false_negative_rate": 0.0
+  },
+  "per_class_metrics": {
+    "real": {
+      "precision": 1.0,
+      "recall": 0.9941520467836257,
+      "f1": 0.9970674486803519
+    },
+    "fake": {
+      "precision": 0.9782608695652174,
+      "recall": 1.0,
+      "f1": 0.989010989010989
+    }
+  },
+  "targets": {
+    "accuracy_target": 0.9,
+    "accuracy_achieved": true,
+    "auc_target": 0.95,
+    "auc_achieved": true,
+    "fpr_target": 0.05,
+    "fpr_achieved": 
