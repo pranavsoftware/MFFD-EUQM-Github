@@ -4,11 +4,13 @@
 
 **This project is protected under Indian Patent Law and is officially patented by the Government of India.**
 
-- **Patent Application**: IPR0002610P
+- **Patent Application Number**: 202641027783
 - **Patent Status**: Indian Patent Filed
-- **Patent Holder**: Government of India (Represented by NIT Trichy)
-- **Filing Date**: 2025
-- **Patent Type**: Invention Disclosure Format (IDF) - Category B
+- **Patent Holder**: Government of India (Represented by Vellore Institute of Technology)
+- **Filing Date**: 09/03/2026
+- **Publication Date**: 20/03/2026
+- **Application Type**: Ordinary Application
+- **Field of Invention**: Electronics
 
 ---
 
@@ -21,7 +23,7 @@ This work is credited to the following inventors:
 3. **Ajitesh Sharma** - Co-Researcher
 4. **Hansaj** - Co-Researcher
 
-**Affiliation**: National Institute of Technology (NIT) Trichy, India
+**Affiliation**: Vellore Institute of Technology (VIT) Vellore, India
 
 ---
 
@@ -452,12 +454,12 @@ def classify_with_confidence(audio_path, model, n_stochastic_passes=50):
 This code is licensed under the **Apache License 2.0** - see [LICENSE](LICENSE) file for details.
 
 ### Patent Protection
-The underlying invention is protected by **Indian Patent IPR0002610P** filed by National Institute of Technology (NIT) Trichy.
+The underlying invention is protected by **Indian Patent Application Number 202641027783** filed by Vellore Institute of Technology (VIT) Vellore.
 
 **Important**: 
 - **Academic Use**: Permitted with proper attribution
-- **Commercial Use**: Requires explicit patent license from NIT Trichy
-- Contact: ipr@nitt.edu for licensing inquiries
+- **Commercial Use**: Requires explicit patent license from VIT Vellore
+- Contact: ipr@vit.ac.in for licensing inquiries
 
 ---
 
@@ -472,8 +474,8 @@ The underlying invention is protected by **Indian Patent IPR0002610P** filed by 
 **Contact Information**:
 - **Primary Contact**: Pranav Rayban
 - **Email**: raybanpranav@gmail.com
-- **Institution**: National Institute of Technology (NIT) Trichy
-- **Patent Inquiries**: ipr@nitt.edu
+- **Institution**: Vellore Institute of Technology (VIT) Vellore
+- **Patent Inquiries**: ipr@vit.ac.in
 
 ---
 
@@ -488,7 +490,7 @@ If you use this work in your research, please cite:
   journal={International Journal of Machine Learning and Cybernetics},
   year={2026},
   publisher={Springer},
-  note={Indian Patent IPR0002610P}
+  note={Indian Patent Application Number 202641027783}
 }
 ```
 
