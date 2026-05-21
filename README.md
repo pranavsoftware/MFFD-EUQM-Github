@@ -1,4 +1,4 @@
-﻿# MFFD-EUQM: Multi-Domain Feature Fusion with Explainability for Audio Deepfake Detection
+# MFFD-EUQM: Multi-Domain Feature Fusion with Explainability for Audio Deepfake Detection
 
 ## 🔒 Patent Notice
 
@@ -492,14 +492,6 @@ If you use this work in your research, please cite:
 }
 ```
 
----
-
-## 🙏 Acknowledgments
-
-This work was supported by:
-- National Institute of Technology (NIT) Trichy
-- Government of India - Patent Protection Program
-- Research community for invaluable feedback
 
 ---
 
@@ -527,5 +519,4 @@ This work was supported by:
 
 **Last Updated**: May 2026  
 **Repository Status**: Active  
-**Patent Status**: IPR0002610P (Filed)  
-**Institution**: National Institute of Technology (NIT) Trichy, India
+
